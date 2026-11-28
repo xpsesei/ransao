@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4840,
+    "count": 4841,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7302,
+    "count": 7305,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4293,
+    "count": 4294,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -224,7 +224,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19248,
+    "count": 19250,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -433,7 +433,7 @@
   },
   {
     "name": "国产剧",
-    "count": 8425,
+    "count": 8426,
     "files": [
       "cat_3fc0b225a0_part1.json",
       "cat_3fc0b225a0_part2.json",
@@ -689,12 +689,13 @@
   },
   {
     "name": "日韩综艺",
-    "count": 400,
+    "count": 401,
     "files": [
       "cat_430465b915_part1.json",
       "cat_430465b915_part2.json",
       "cat_430465b915_part3.json",
-      "cat_430465b915_part4.json"
+      "cat_430465b915_part4.json",
+      "cat_430465b915_part5.json"
     ]
   },
   {
@@ -813,7 +814,7 @@
   },
   {
     "name": "动画片",
-    "count": 848,
+    "count": 849,
     "files": [
       "cat_52a4821235_part1.json",
       "cat_52a4821235_part2.json",
@@ -852,7 +853,7 @@
   },
   {
     "name": "泰剧",
-    "count": 744,
+    "count": 745,
     "files": [
       "cat_9e7a40dbaa_part1.json",
       "cat_9e7a40dbaa_part2.json",
@@ -866,7 +867,7 @@
   },
   {
     "name": "篮球",
-    "count": 2985,
+    "count": 2996,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
@@ -961,7 +962,7 @@
   },
   {
     "name": "足球",
-    "count": 3993,
+    "count": 3998,
     "files": [
       "cat_ed05233ac8_part1.json",
       "cat_ed05233ac8_part2.json",
@@ -1085,7 +1086,7 @@
   },
   {
     "name": "女频恋爱",
-    "count": 9231,
+    "count": 9232,
     "files": [
       "cat_ebf6fb2fbc_part1.json",
       "cat_ebf6fb2fbc_part2.json",
@@ -1227,7 +1228,7 @@
   },
   {
     "name": "脑洞悬疑",
-    "count": 1139,
+    "count": 1138,
     "files": [
       "cat_dfa080be27_part1.json",
       "cat_dfa080be27_part2.json",
@@ -1295,7 +1296,7 @@
   },
   {
     "name": "古装仙侠",
-    "count": 4416,
+    "count": 4418,
     "files": [
       "cat_3f373f3146_part1.json",
       "cat_3f373f3146_part2.json",
@@ -1346,7 +1347,7 @@
   },
   {
     "name": "现代都市",
-    "count": 11904,
+    "count": 11914,
     "files": [
       "cat_35cbbe42a2_part1.json",
       "cat_35cbbe42a2_part2.json",
@@ -1472,7 +1473,7 @@
   },
   {
     "name": "Netflix电影",
-    "count": 148,
+    "count": 149,
     "files": [
       "cat_09b5c18764_part1.json",
       "cat_09b5c18764_part2.json"
