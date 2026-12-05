@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7312,
+    "count": 7314,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4300,
+    "count": 4302,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -219,7 +219,8 @@
       "cat_412cee3766_part40.json",
       "cat_412cee3766_part41.json",
       "cat_412cee3766_part42.json",
-      "cat_412cee3766_part43.json"
+      "cat_412cee3766_part43.json",
+      "cat_412cee3766_part44.json"
     ]
   },
   {
@@ -524,7 +525,7 @@
   },
   {
     "name": "香港剧",
-    "count": 1643,
+    "count": 1644,
     "files": [
       "cat_e2f638fdfb_part1.json",
       "cat_e2f638fdfb_part2.json",
@@ -557,7 +558,7 @@
   },
   {
     "name": "美国剧",
-    "count": 2822,
+    "count": 2823,
     "files": [
       "cat_3f40a58533_part1.json",
       "cat_3f40a58533_part2.json",
@@ -614,7 +615,7 @@
   },
   {
     "name": "韩国剧",
-    "count": 905,
+    "count": 907,
     "files": [
       "cat_a394da6525_part1.json",
       "cat_a394da6525_part2.json",
@@ -713,7 +714,7 @@
   },
   {
     "name": "国产动漫",
-    "count": 1719,
+    "count": 1720,
     "files": [
       "cat_e8574c39f5_part1.json",
       "cat_e8574c39f5_part2.json",
@@ -829,7 +830,7 @@
   },
   {
     "name": "犯罪片",
-    "count": 110,
+    "count": 111,
     "files": [
       "cat_472b759a45_part1.json",
       "cat_472b759a45_part2.json"
@@ -853,7 +854,7 @@
   },
   {
     "name": "泰剧",
-    "count": 751,
+    "count": 752,
     "files": [
       "cat_9e7a40dbaa_part1.json",
       "cat_9e7a40dbaa_part2.json",
@@ -867,7 +868,7 @@
   },
   {
     "name": "篮球",
-    "count": 3040,
+    "count": 3042,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
@@ -963,7 +964,7 @@
   },
   {
     "name": "足球",
-    "count": 4051,
+    "count": 4055,
     "files": [
       "cat_ed05233ac8_part1.json",
       "cat_ed05233ac8_part2.json",
@@ -1298,7 +1299,7 @@
   },
   {
     "name": "古装仙侠",
-    "count": 4444,
+    "count": 4445,
     "files": [
       "cat_3f373f3146_part1.json",
       "cat_3f373f3146_part2.json",
