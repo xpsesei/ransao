@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7317,
+    "count": 7318,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -141,7 +141,7 @@
   },
   {
     "name": "爱情片",
-    "count": 1066,
+    "count": 1067,
     "files": [
       "cat_41373d5e90_part1.json",
       "cat_41373d5e90_part2.json",
@@ -225,7 +225,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19269,
+    "count": 19271,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -434,7 +434,7 @@
   },
   {
     "name": "国产剧",
-    "count": 8449,
+    "count": 8450,
     "files": [
       "cat_3fc0b225a0_part1.json",
       "cat_3fc0b225a0_part2.json",
