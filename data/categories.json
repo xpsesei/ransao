@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4850,
+    "count": 4852,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4303,
+    "count": 4304,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -558,7 +558,7 @@
   },
   {
     "name": "美国剧",
-    "count": 2825,
+    "count": 2826,
     "files": [
       "cat_3f40a58533_part1.json",
       "cat_3f40a58533_part2.json",
@@ -650,7 +650,7 @@
   },
   {
     "name": "海外剧",
-    "count": 409,
+    "count": 411,
     "files": [
       "cat_b0530fdf5f_part1.json",
       "cat_b0530fdf5f_part2.json",
@@ -815,7 +815,7 @@
   },
   {
     "name": "动画片",
-    "count": 851,
+    "count": 852,
     "files": [
       "cat_52a4821235_part1.json",
       "cat_52a4821235_part2.json",
@@ -854,7 +854,7 @@
   },
   {
     "name": "泰剧",
-    "count": 752,
+    "count": 753,
     "files": [
       "cat_9e7a40dbaa_part1.json",
       "cat_9e7a40dbaa_part2.json",
@@ -1089,7 +1089,7 @@
   },
   {
     "name": "女频恋爱",
-    "count": 9263,
+    "count": 9272,
     "files": [
       "cat_ebf6fb2fbc_part1.json",
       "cat_ebf6fb2fbc_part2.json",
@@ -1249,7 +1249,7 @@
   },
   {
     "name": "年代穿越",
-    "count": 4369,
+    "count": 4371,
     "files": [
       "cat_7b80b7410c_part1.json",
       "cat_7b80b7410c_part2.json",
@@ -1299,7 +1299,7 @@
   },
   {
     "name": "古装仙侠",
-    "count": 4455,
+    "count": 4457,
     "files": [
       "cat_3f373f3146_part1.json",
       "cat_3f373f3146_part2.json",
@@ -1350,7 +1350,7 @@
   },
   {
     "name": "现代都市",
-    "count": 12011,
+    "count": 12029,
     "files": [
       "cat_35cbbe42a2_part1.json",
       "cat_35cbbe42a2_part2.json",
@@ -1477,7 +1477,7 @@
   },
   {
     "name": "Netflix电影",
-    "count": 150,
+    "count": 151,
     "files": [
       "cat_09b5c18764_part1.json",
       "cat_09b5c18764_part2.json"
