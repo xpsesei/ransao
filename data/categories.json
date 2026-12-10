@@ -225,7 +225,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19274,
+    "count": 19275,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -434,7 +434,7 @@
   },
   {
     "name": "国产剧",
-    "count": 8453,
+    "count": 8454,
     "files": [
       "cat_3fc0b225a0_part1.json",
       "cat_3fc0b225a0_part2.json",
@@ -650,7 +650,7 @@
   },
   {
     "name": "海外剧",
-    "count": 411,
+    "count": 413,
     "files": [
       "cat_b0530fdf5f_part1.json",
       "cat_b0530fdf5f_part2.json",
@@ -661,7 +661,7 @@
   },
   {
     "name": "大陆综艺",
-    "count": 2290,
+    "count": 2291,
     "files": [
       "cat_235f2faded_part1.json",
       "cat_235f2faded_part2.json",
@@ -868,7 +868,7 @@
   },
   {
     "name": "篮球",
-    "count": 3055,
+    "count": 3057,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
