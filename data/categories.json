@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4862,
+    "count": 4863,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7332,
+    "count": 7336,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -158,7 +158,7 @@
   },
   {
     "name": "科幻片",
-    "count": 1066,
+    "count": 1068,
     "files": [
       "cat_e059b95c48_part1.json",
       "cat_e059b95c48_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4323,
+    "count": 4326,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -225,7 +225,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19287,
+    "count": 19292,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -558,7 +558,7 @@
   },
   {
     "name": "美国剧",
-    "count": 2834,
+    "count": 2836,
     "files": [
       "cat_3f40a58533_part1.json",
       "cat_3f40a58533_part2.json",
@@ -615,7 +615,7 @@
   },
   {
     "name": "韩国剧",
-    "count": 909,
+    "count": 911,
     "files": [
       "cat_a394da6525_part1.json",
       "cat_a394da6525_part2.json",
@@ -631,7 +631,7 @@
   },
   {
     "name": "日本剧",
-    "count": 1302,
+    "count": 1303,
     "files": [
       "cat_5477ee8b0b_part1.json",
       "cat_5477ee8b0b_part2.json",
@@ -651,7 +651,7 @@
   },
   {
     "name": "海外剧",
-    "count": 415,
+    "count": 417,
     "files": [
       "cat_b0530fdf5f_part1.json",
       "cat_b0530fdf5f_part2.json",
@@ -662,7 +662,7 @@
   },
   {
     "name": "大陆综艺",
-    "count": 2295,
+    "count": 2296,
     "files": [
       "cat_235f2faded_part1.json",
       "cat_235f2faded_part2.json",
@@ -710,7 +710,7 @@
   },
   {
     "name": "欧美综艺",
-    "count": 78,
+    "count": 79,
     "file": "cat_9844a6c9ba.json"
   },
   {
@@ -839,7 +839,7 @@
   },
   {
     "name": "奇幻片",
-    "count": 38,
+    "count": 39,
     "file": "cat_8517011342.json"
   },
   {
@@ -855,7 +855,7 @@
   },
   {
     "name": "泰剧",
-    "count": 755,
+    "count": 756,
     "files": [
       "cat_9e7a40dbaa_part1.json",
       "cat_9e7a40dbaa_part2.json",
@@ -869,7 +869,7 @@
   },
   {
     "name": "篮球",
-    "count": 3100,
+    "count": 3121,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
@@ -901,7 +901,8 @@
       "cat_ea2eed1fb5_part28.json",
       "cat_ea2eed1fb5_part29.json",
       "cat_ea2eed1fb5_part30.json",
-      "cat_ea2eed1fb5_part31.json"
+      "cat_ea2eed1fb5_part31.json",
+      "cat_ea2eed1fb5_part32.json"
     ]
   },
   {
