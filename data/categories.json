@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7338,
+    "count": 7339,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4331,
+    "count": 4333,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -816,7 +816,7 @@
   },
   {
     "name": "动画片",
-    "count": 856,
+    "count": 857,
     "files": [
       "cat_52a4821235_part1.json",
       "cat_52a4821235_part2.json",
