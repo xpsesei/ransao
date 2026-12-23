@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4865,
+    "count": 4866,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7342,
+    "count": 7343,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -141,7 +141,7 @@
   },
   {
     "name": "爱情片",
-    "count": 1068,
+    "count": 1069,
     "files": [
       "cat_41373d5e90_part1.json",
       "cat_41373d5e90_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4336,
+    "count": 4337,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -225,7 +225,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19301,
+    "count": 19305,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -663,7 +663,7 @@
   },
   {
     "name": "大陆综艺",
-    "count": 2299,
+    "count": 2301,
     "files": [
       "cat_235f2faded_part1.json",
       "cat_235f2faded_part2.json",
@@ -687,7 +687,8 @@
       "cat_235f2faded_part20.json",
       "cat_235f2faded_part21.json",
       "cat_235f2faded_part22.json",
-      "cat_235f2faded_part23.json"
+      "cat_235f2faded_part23.json",
+      "cat_235f2faded_part24.json"
     ]
   },
   {
@@ -716,7 +717,7 @@
   },
   {
     "name": "国产动漫",
-    "count": 1723,
+    "count": 1724,
     "files": [
       "cat_e8574c39f5_part1.json",
       "cat_e8574c39f5_part2.json",
@@ -870,7 +871,7 @@
   },
   {
     "name": "篮球",
-    "count": 3160,
+    "count": 3163,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
