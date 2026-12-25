@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4868,
+    "count": 4869,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -663,7 +663,7 @@
   },
   {
     "name": "大陆综艺",
-    "count": 2303,
+    "count": 2304,
     "files": [
       "cat_235f2faded_part1.json",
       "cat_235f2faded_part2.json",
@@ -693,7 +693,7 @@
   },
   {
     "name": "日韩综艺",
-    "count": 412,
+    "count": 413,
     "files": [
       "cat_430465b915_part1.json",
       "cat_430465b915_part2.json",
@@ -1094,7 +1094,7 @@
   },
   {
     "name": "女频恋爱",
-    "count": 9372,
+    "count": 9373,
     "files": [
       "cat_ebf6fb2fbc_part1.json",
       "cat_ebf6fb2fbc_part2.json",
@@ -1305,7 +1305,7 @@
   },
   {
     "name": "古装仙侠",
-    "count": 4498,
+    "count": 4501,
     "files": [
       "cat_3f373f3146_part1.json",
       "cat_3f373f3146_part2.json",
@@ -1351,12 +1351,13 @@
       "cat_3f373f3146_part42.json",
       "cat_3f373f3146_part43.json",
       "cat_3f373f3146_part44.json",
-      "cat_3f373f3146_part45.json"
+      "cat_3f373f3146_part45.json",
+      "cat_3f373f3146_part46.json"
     ]
   },
   {
     "name": "现代都市",
-    "count": 12157,
+    "count": 12159,
     "files": [
       "cat_35cbbe42a2_part1.json",
       "cat_35cbbe42a2_part2.json",
