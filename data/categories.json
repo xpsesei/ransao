@@ -6,7 +6,7 @@
   },
   {
     "name": "动作片",
-    "count": 4871,
+    "count": 4873,
     "files": [
       "cat_e1ce15245d_part1.json",
       "cat_e1ce15245d_part2.json",
@@ -61,7 +61,7 @@
   },
   {
     "name": "喜剧片",
-    "count": 7348,
+    "count": 7349,
     "files": [
       "cat_5086e3afc3_part1.json",
       "cat_5086e3afc3_part2.json",
@@ -141,7 +141,7 @@
   },
   {
     "name": "爱情片",
-    "count": 1070,
+    "count": 1071,
     "files": [
       "cat_41373d5e90_part1.json",
       "cat_41373d5e90_part2.json",
@@ -175,7 +175,7 @@
   },
   {
     "name": "恐怖片",
-    "count": 4341,
+    "count": 4343,
     "files": [
       "cat_412cee3766_part1.json",
       "cat_412cee3766_part2.json",
@@ -435,7 +435,7 @@
   },
   {
     "name": "国产剧",
-    "count": 8503,
+    "count": 8504,
     "files": [
       "cat_3fc0b225a0_part1.json",
       "cat_3fc0b225a0_part2.json",
@@ -560,7 +560,7 @@
   },
   {
     "name": "美国剧",
-    "count": 2846,
+    "count": 2848,
     "files": [
       "cat_3f40a58533_part1.json",
       "cat_3f40a58533_part2.json",
@@ -600,7 +600,7 @@
   },
   {
     "name": "纪录片",
-    "count": 1048,
+    "count": 1053,
     "files": [
       "cat_c69a1c5423_part1.json",
       "cat_c69a1c5423_part2.json",
@@ -617,7 +617,7 @@
   },
   {
     "name": "韩国剧",
-    "count": 915,
+    "count": 916,
     "files": [
       "cat_a394da6525_part1.json",
       "cat_a394da6525_part2.json",
@@ -694,7 +694,7 @@
   },
   {
     "name": "日韩综艺",
-    "count": 414,
+    "count": 415,
     "files": [
       "cat_430465b915_part1.json",
       "cat_430465b915_part2.json",
@@ -872,7 +872,7 @@
   },
   {
     "name": "篮球",
-    "count": 3191,
+    "count": 3203,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
@@ -905,7 +905,8 @@
       "cat_ea2eed1fb5_part29.json",
       "cat_ea2eed1fb5_part30.json",
       "cat_ea2eed1fb5_part31.json",
-      "cat_ea2eed1fb5_part32.json"
+      "cat_ea2eed1fb5_part32.json",
+      "cat_ea2eed1fb5_part33.json"
     ]
   },
   {
@@ -969,7 +970,7 @@
   },
   {
     "name": "足球",
-    "count": 4192,
+    "count": 4194,
     "files": [
       "cat_ed05233ac8_part1.json",
       "cat_ed05233ac8_part2.json",
