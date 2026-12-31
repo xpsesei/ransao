@@ -225,7 +225,7 @@
   },
   {
     "name": "剧情片",
-    "count": 19311,
+    "count": 19313,
     "files": [
       "cat_dddbfb9bdd_part1.json",
       "cat_dddbfb9bdd_part2.json",
@@ -435,7 +435,7 @@
   },
   {
     "name": "国产剧",
-    "count": 8511,
+    "count": 8515,
     "files": [
       "cat_3fc0b225a0_part1.json",
       "cat_3fc0b225a0_part2.json",
@@ -560,7 +560,7 @@
   },
   {
     "name": "美国剧",
-    "count": 2849,
+    "count": 2850,
     "files": [
       "cat_3f40a58533_part1.json",
       "cat_3f40a58533_part2.json",
@@ -633,7 +633,7 @@
   },
   {
     "name": "日本剧",
-    "count": 1314,
+    "count": 1316,
     "files": [
       "cat_5477ee8b0b_part1.json",
       "cat_5477ee8b0b_part2.json",
@@ -664,7 +664,7 @@
   },
   {
     "name": "大陆综艺",
-    "count": 2311,
+    "count": 2312,
     "files": [
       "cat_235f2faded_part1.json",
       "cat_235f2faded_part2.json",
@@ -694,7 +694,7 @@
   },
   {
     "name": "日韩综艺",
-    "count": 419,
+    "count": 420,
     "files": [
       "cat_430465b915_part1.json",
       "cat_430465b915_part2.json",
@@ -718,7 +718,7 @@
   },
   {
     "name": "国产动漫",
-    "count": 1726,
+    "count": 1727,
     "files": [
       "cat_e8574c39f5_part1.json",
       "cat_e8574c39f5_part2.json",
@@ -872,7 +872,7 @@
   },
   {
     "name": "篮球",
-    "count": 3216,
+    "count": 3222,
     "files": [
       "cat_ea2eed1fb5_part1.json",
       "cat_ea2eed1fb5_part2.json",
@@ -970,7 +970,7 @@
   },
   {
     "name": "足球",
-    "count": 4197,
+    "count": 4204,
     "files": [
       "cat_ed05233ac8_part1.json",
       "cat_ed05233ac8_part2.json",
@@ -1013,7 +1013,8 @@
       "cat_ed05233ac8_part39.json",
       "cat_ed05233ac8_part40.json",
       "cat_ed05233ac8_part41.json",
-      "cat_ed05233ac8_part42.json"
+      "cat_ed05233ac8_part42.json",
+      "cat_ed05233ac8_part43.json"
     ]
   },
   {
